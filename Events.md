@@ -1,4 +1,4 @@
-## Game produces events:
+# Game produces events:
 
 [https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing](https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing)
 
@@ -45,4 +45,4 @@
 
 
 ***
-## Game/Player consumes events:
+# Game/Player consumes events:
