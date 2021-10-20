@@ -2,7 +2,6 @@
 Fachliches Datenmodel:
 [https://drive.google.com/file/d/1mMycq4j5X330DVoMVIUzEJTqiqZ530jq/view?usp=sharing](https://drive.google.com/file/d/1mMycq4j5X330DVoMVIUzEJTqiqZ530jq/view?usp=sharing)
 
-![](https://drive.google.com/file/d/1-sAbab-rC40hQI8bgGzfttxaTj5LiY2N/view?usp=sharing)
 
 ***
 
