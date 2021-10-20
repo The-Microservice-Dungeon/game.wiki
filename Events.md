@@ -1,6 +1,7 @@
 ## Game produces events:
 
 Events(chronologic):
+
 “Game Created”: when admin creates the game
 (“Player {name} joined the game”: when player joins the game)
 “Game started”: when admin starts the game
