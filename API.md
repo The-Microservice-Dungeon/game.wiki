@@ -4,9 +4,9 @@
 
 Body:
 
-Player-Id:01
+`Player-Id:01`
 
-Money: 777
+`Money: 777`
 
 
 ***
@@ -24,13 +24,13 @@ error handling if not enough money
 
 response-body:
 
-Player-Id: 01
+`Player-Id: 01`
 
-Name: xyz
+`Name: xyz`
 
-Money: 200
+`Money: 200`
 
-Roboter-Id: UUID (Liste)
+`Roboter-Id: UUID (Liste)`
 
 
 
@@ -41,15 +41,15 @@ Roboter-Id: UUID (Liste)
 
 response-body:
 
-Player-Id: 01
+`Player-Id: 01`
 
-Roboter-Id: UUID
+`Roboter-Id: UUID`
 
-Phase-Id: 5
+`Phase-Id: 5`
 
-command: xxxxx(blob)
+`command: xxxxx(blob)`
 
-target-id: UUID
+`target-id: UUID`
 
 
 ***
@@ -59,15 +59,15 @@ target-id: UUID
 
 request-body:
 
-Player-Id: 01
+`Player-Id: 01`
 
-Roboter-Id: UUID
+`Roboter-Id: UUID`
 
-Phase-Id: 5
+`Phase-Id: 5`
 
-command: xxxxx(blob)
+`command: xxxxx(blob)`
 
-target-id: UUID
+`target-id: UUID`
 
 
 ***
