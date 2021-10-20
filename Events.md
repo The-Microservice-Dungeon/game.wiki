@@ -3,8 +3,11 @@
 Events(chronologic):
 
 “Game Created”: when admin creates the game
+
 (“Player {name} joined the game”: when player joins the game)
+
 “Game started”: when admin starts the game
+
 “Round 0 started”
 “Command execution Phase: Passive Scouting started”
 “Round 0 ended”
