@@ -2,6 +2,8 @@
 
 [https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing](https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing)
 
+# Trading
+
 **get** player/{player-id}/money
 
 Body:
@@ -21,6 +23,7 @@ error handling if not enough money
 
 ***
 
+# Admin
 
 **create** player/{name}
 
@@ -38,6 +41,7 @@ response-body:
 
 ***
 
+# Robot / Gamelog
 
 **get** player/{player-id}/robots/{robot-id}/command
 
@@ -56,6 +60,7 @@ response-body:
 
 ***
 
+# Command-Center
 
 **create** player/{player-id}/robots/{robot-id}/command
 
