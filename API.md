@@ -1,5 +1,7 @@
 ## Rest - APIs we provide
 
+[https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing](https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing)
+
 **get** player/{player-id}/money
 
 Body:
