@@ -1,6 +1,6 @@
 ## Game produces events:
 
-Events(chronologisch):
+# Events(chronologisch):
 
 “Game Created”: when admin creates the game
 (“Player {name} joined the game”: when player joins the game)
