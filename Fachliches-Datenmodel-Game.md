@@ -7,4 +7,4 @@ Fachliches Datenmodel:
 
 
 Sub-Domain Miroboard:
-[[https://miro.com/app/board/o9J_lqOhu6w=/?invite_link_id=976652958110](https://miro.com/app/board/o9J_lqOhu6w=/?invite_link_id=976652958110)]([https://miro.com/app/board/o9J_lqOhu6w=/?invite_link_id=976652958110](https://miro.com/app/board/o9J_lqOhu6w=/?invite_link_id=976652958110))
+[[https://miro.com/app/board/o9J_lqOhu6w=/?invite_link_id=976652958110](https://miro.com/app/board/o9J_lqOhu6w=/?invite_link_id=976652958110)]
