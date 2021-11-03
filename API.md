@@ -1,11 +1,11 @@
-# Providing REST API
+# Provided REST API
 
-Original Requirements
+Original Requirements\
 https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/edit?usp=sharing
 
-Resulting openAPI Specification v1.0.ß
+Resulting openAPI Specification v1.0.0\
 https://drive.google.com/file/d/1MlMtDKLfuDN3ctnC5m4-6s_j7MScZGxo/view?usp=sharing
 
 ***
 
-# Needed API's:
+# Required API's:
