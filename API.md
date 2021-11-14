@@ -6,5 +6,5 @@ https://docs.google.com/document/d/1rEwJIWtLR-7aODvflNCqGHwFIZ-puRQZfQwfmt3duO8/
 Resulting openAPI Specification v1.1.0\
 https://drive.google.com/file/d/1N9P0CZjBIHdimEU20k8e6BHw5JEl0tSd/view?usp=sharing
 
-Specification v1.2.0 (14.11.2021)\
+Specification v1.2.0 (14.11.2021 12:37)\
 https://drive.google.com/file/d/1Ntvv-XzTEEc6dPvJQdne8sxdRz8kdokK/view?usp=sharing
