@@ -11,3 +11,7 @@ https://drive.google.com/file/d/1Ntvv-XzTEEc6dPvJQdne8sxdRz8kdokK/view?usp=shari
 
 Specification v1.2.1 (15.11.2021 18:01)\
 https://drive.google.com/file/d/1PeEPi-l-C8gcLclFv1WUVliksV-U3mFd/view?usp=sharing
+
+Specification v1.3.1 (27.11.2021 12:00)\
+https://github.com/The-Microservice-Dungeon/game/blob/main/doc/Game_Service_API_v3.1.yaml
+
